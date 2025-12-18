@@ -1,20 +1,63 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Tech AI Manager Insider
 
-# Run and deploy your AI Studio app
+Eine conversion-optimierte Landing Page für den "Tech AI Manager Insider" Newsletter - speziell für technische KI-Manager.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/18G8-AuBDL_cGA57xszo3J4ClmkR1Q7C2
+- **Conversion-Optimierung**: Mehrere strategisch platzierte CTAs (Hero, Mobile Menu, nach Benefits, nach Testimonials)
+- **Interaktive Animationen**: Floating Icons, Card-Hover-Effekte, pulsierende Buttons, animierter Subscriber-Counter
+- **Webhook-Integration**: E-Mail-Adressen werden automatisch an einen konfigurierbaren Webhook gesendet
+- **Responsive Design**: Mobile-first Ansatz mit optimierter Navigation
+- **Moderne UI**: Glassmorphism, Gradient-Effekte, smooth Transitions
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React 19 + TypeScript
+- Vite (Dev Server & Build Tool)
+- Tailwind CSS (via CDN)
+- Lucide React (Icons)
 
+## Installation
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+**Voraussetzungen:** Node.js
+
+```bash
+# Dependencies installieren
+npm install
+
+# Development Server starten
+npm run dev
+
+# Production Build erstellen
+npm run build
+
+# Production Build lokal testen
+npm run preview
+```
+
+Der Development Server läuft auf http://localhost:3000
+
+## Projektstruktur
+
+```
+├── App.tsx                 # Hauptkomponente mit Landing Page
+├── index.tsx               # React Entry Point
+├── index.html              # HTML Template mit CSS-Animationen
+├── types.ts                # TypeScript Interfaces
+├── components/
+│   └── BenefitCard.tsx     # Wiederverwendbare Benefit-Card Komponente
+├── vite.config.ts          # Vite Konfiguration
+└── tsconfig.json           # TypeScript Konfiguration
+```
+
+## Webhook-Konfiguration
+
+Die E-Mail-Adressen werden an einen Webhook gesendet. Um den Webhook anzupassen, ändere die URL in `App.tsx`:
+
+```typescript
+const webhookUrl = `https://dein-webhook.com/endpoint?email=${encodeURIComponent(email)}`;
+```
+
+## Lizenz
+
+Alle Rechte vorbehalten.
